@@ -1,6 +1,3 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7c1ac8e6-2837-4207-a9d1-305a8fa48316" /># dockerized-web-application
-A beginner-friendly containerized web application built with Python Flask, Docker, and Docker Compose. Demonstrates Docker image creation, container management, port mapping, and multi-container application setup with MongoDB.
-
 # Dockerized Web Application
 
 A beginner-friendly containerized web application built using **Python Flask, Docker, and Docker Compose**. This project demonstrates the fundamentals of containerization, Docker image creation, container management, port mapping, and multi-container application setup using MongoDB.
@@ -91,6 +88,7 @@ Run the following command:
 ```bash
 docker build -t my-web-app:1.0 .
 ```
+text<img width="1920" height="1015" alt="Screenshot (1201)" src="https://github.com/user-attachments/assets/47ee6d5f-a7d9-457c-afbe-c53a9d2448cc" />
 
 This command builds a custom Docker image using the instructions defined in the Dockerfile.
 
@@ -108,15 +106,18 @@ Open your browser and visit:
 
 ```text
 http://localhost:5000
+   
 ```
 
 You should see a JSON response confirming that the application is running.
 
 To check the health endpoint:
 
-```text
+```
+
 http://localhost:5000/health
 ```
+<img width="1920" height="941" alt="Screenshot (1202)" src="https://github.com/user-attachments/assets/b1ec4bf6-222f-4049-aab2-37cd1d957274" />
 
 ---
 
@@ -218,3 +219,4 @@ Software Engineering Graduate | Aspiring DevOps Engineer
 ⭐ If you find this project useful, feel free to explore the repository and share your feedback.
 
 **Built as part of my hands-on learning journey in DevOps and containerization.**
+
